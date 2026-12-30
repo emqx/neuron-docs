@@ -155,6 +155,7 @@ Neuron 的 MQTT 插件支持 MQTT over SSL。
 * 消息服务质量：选择 0
 * 服务器地址：使用默认的公共的 EMQX Broker（broker.emqx.io）；
 * 服务器端口：使用 MQTT broker port（1883）；
+* 用户名：输入用户名，例如 `<your-username>`。请使用唯一且难以猜测的用户名，例如一个较长的随机字符串，并在所有需要互相收发消息的客户端中使用同一用户名；
 * 其他保持默认配置，点击**提交**，完成北向应用的配置，应用卡片自动进入 **运行中** 的工作状态。
 
 ![mqtt-config](./assets/mqtt-config.png)
@@ -172,6 +173,7 @@ Neuron 的 MQTT 插件支持 MQTT over SSL。
 - **名称**：输入连接名称，如 neuronmqtt
 - **服务器地址**：保留默认 broker.emqx.io
 - **端口**：保留默认值 1883
+- **用户名**：输入与 Neuron MQTT 应用中相同的用户名，例如 `<your-username>`
 - 其他可保留默认设置
 - 点击**连接**
 

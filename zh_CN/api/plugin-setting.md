@@ -303,8 +303,9 @@
         "host": "broker.emqx.io",
         // required, MQTT Broker port number
         "port": 1883,
-        // optional, username to use when connecting to the broker
-        "username": "",
+        // optional, username to use when connecting to the broker.
+        // broker.emqx.io gives each username its own topic space; use a unique, hard-to-guess username
+        "username": "<your-username>",
         // optional, the password to use when connecting to the broker
         "password": "",
         // required, ca file, only enabled when the ssl value is true

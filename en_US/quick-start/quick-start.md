@@ -164,6 +164,7 @@ Set MQTT connection:
 
 * **Upload topic**: Use the default escalation topic (/neuron/mqtt/upload).
 * **Host**: Use the default [public EMQX Broker](https://www.emqx.com/en/mqtt/public-mqtt5-broker) (broker.emqx.io).
+* **Username**: Enter a username, for example `<your-username>`. Use a unique, hard-to-guess username, for example a long random string, and use the same username in all clients that need to exchange messages.
 * For the rest fields, you can keep the default settings. 
 * Click **Submit** to complete the configuration of northbound application, and the application card will automatically enter the working state of **Running**.
 
@@ -189,7 +190,7 @@ After the subscription is completed, users can use the MQTT client (MQTX is reco
 
 After successful subscription, we can see that MQTT X can directly receive the data collected and reported by Neuron.
 
-* Ppen MQTT X to add a new connection, correctly fill in the name and the Host and Port of the public EMQX Broker, and complete the connection;
+* Ppen MQTT X to add a new connection, correctly fill in the name and the Host and Port of the public EMQX Broker, set **Username** to the same username as in the application configuration, and complete the connection;
 * Add a new subscription, and the **Topic** should be consistent with the **Upload topic** in the applicatin configuration step, for example, `/neuron/mqtt/upload`.
 
 :::tip
