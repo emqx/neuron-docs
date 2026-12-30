@@ -156,6 +156,7 @@ $ telnet <运行 Modbus 模拟器 PC 端的 IP> 502
 
 * 使用默认的上报主题（/neuron/mqtt/upload）；
 * 使用默认的公共的 EMQX Broker（broker.emqx.io）；
+* 用户名：输入用户名，例如 `<your-username>`。请使用唯一且难以猜测的用户名，例如一个较长的随机字符串，并在所有需要互相收发消息的客户端中使用同一用户名；
 * 点击`提交`，完成北向应用的配置，应用卡片自动进入 **运行中** 的工作状态。
 
 ### 第九步，订阅南向标签组
@@ -180,7 +181,7 @@ $ telnet <运行 Modbus 模拟器 PC 端的 IP> 502
 
 订阅成功之后可以看到 MQTTX 可以一直接收到 Neuron 采集并上报过来的数据。
 
-* 打开 MQTTX 添加新的连接，正确填写名称与公共 EMQX Broker 的 Host 与 Port，完成连接;
+* 打开 MQTTX 添加新的连接，正确填写名称与公共 EMQX Broker 的 Host 与 Port，并将用户名设置为与北向应用参数中相同的用户名，完成连接;
 * 添加新的订阅，Topic 要与设置北向应用参数中的 Upload topic 保持一致，例如，填写 `/neuron/mqtt/upload`。
 
 :::tip

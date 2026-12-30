@@ -178,6 +178,7 @@ Click the **Application Configuration** icon on the application card to enter th
 * **Qos level**: Quality of Service, options: 0, 1, 2. Here will use 0.
 * **Broker Host**: Use the default public EMQX Broker (broker.emqx.io);
 * **Broker Port**: Use MQTT broker port(1883);
+* **Username**: Enter a username, for example `<your-username>`. Use a unique, hard-to-guess username, for example a long random string, and use the same username in all clients that need to exchange messages.
 
 For the other fields, keep the default setting and click **Submit** to complete the configuration, and the application card will automatically enter the working state of **Running**.
 
@@ -187,6 +188,7 @@ For the other fields, keep the default setting and click **Submit** to complete 
 * Qos level: Quality of Service, divided into 0, 1, 2;
 * Host: Use the default public EMQX Broker (broker.emqx.io);
 * Port: Use MQTT broker port(1883);
+* Username: Enter your unique username, for example `<your-username>`;
 * Click `Submit` to complete the configuration of the northbound application, and the application card will automatically enter the working state of **Running**.
 
 ## Use MQTTX to View Data
@@ -200,6 +202,7 @@ In MQTTX, click **New Connection** and configure as follows:
 - **Name**: Enter the connection name, for instance, "neuronmqtt".
 - **Host**: Keep the default broker.emqx.io.
 - **Port**: Maintain the default value, which is 1883.
+- **Username**: Enter the same username as in the Neuron MQTT application, for example `<your-username>`.
 - Leave other settings at their default values.
 
 Then click **Connect**.
